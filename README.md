@@ -99,7 +99,7 @@ Designed to work across desktop, tablet, and mobile screen sizes.
 **Bavya Sri S.**
 
 GitHub: [BavyaSri2004](https://github.com/BavyaSri2004)
-
+Website :https://jm-global-seafood.vercel.app/
 ---
 
 *Built with React and Vite.*
